@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdullah | Creative Developer</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;900&family=Tajawal:wght@300;500;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body class="no-scroll">
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Loader -->
+    <div class="loader">
+        <div class="loader-content">
+            <h1 class="loader-title">Abdullah</h1>
+            <div class="loader-line"></div>
+        </div>
+    </div>
+
+    <!-- 3D Canvas Container -->
+    <div id="canvas-container"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Abdullah<span>.</span>Dev</div>
+        <div class="menu-items-wrapper" style="display: flex; gap: 20px; align-items: center;">
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                <i class="fas fa-moon"></i>
+            </button>
+            <div class="menu-toggle">
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" data-text="الرئيسية">الرئيسية</a></li>
+            <li><a href="#about" data-text="من أنا">من أنا</a></li>
+            <li><a href="#skills" data-text="مهاراتي">مهاراتي</a></li>
+            <li><a href="#projects" data-text="مشاريعي">مشاريعي</a></li>
+            <li><a href="#contact" data-text="تواصل معي">تواصل معي</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <p class="hero-subtitle">مرحباً، أنا عبدالله</p>
+                <h1 class="hero-title">
+                    <span class="glitch" data-text="مطور">مطور</span>
+                    <span class="highlight">برمجيات</span>
+                    <br>
+                    <span class="creative-text">أصنع المستقبل</span>
+                </h1>
+                <p class="hero-desc">أحول الأفكار المعقدة إلى تجارب رقمية مذهلة وفريدة من نوعها.</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">شاهد أعمالي <i class="fas fa-arrow-left"></i></a>
+                    <a href="#contact" class="btn btn-outline">تواصل معي</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="geometric-shape">
+                    <div class="shape shape-1"></div>
+                    <div class="shape shape-2"></div>
+                    <div class="shape shape-3"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>تصفح المزيد</span>
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">01</span>
+                <h2 class="section-title">من أنا</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <!-- Placeholder for user image, using a creative pattern CSS instead if no image -->
+                        <div class="pattern-box"></div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>شغف لا يتوقف عن <span class="text-gradient">الابتكار</span></h3>
+                    <p>أنا مطور برمجيات متخصص في بناء تطبيقات الويب الحديثة والمبتكرة. لا أكتب كوداً فحسب، بل أبني
+                        حلولاً رقمية تترك أثراً. أدمج بين المنطق البرمجي الصلب والجماليات البصرية الأخاذة.</p>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="5">0</span>
+                            <span class="stat-label">سنوات خبرة</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="20">0</span>
+                            <span class="stat-label">مشاريع مكتملة</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="100">0</span>
+                            <span class="stat-label">عملاء سعداء</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">02</span>
+                <h2 class="section-title">ترسانتي التقنية</h2>
+            </div>
+            <div class="skills-orbit-container">
+                <!-- Skills will be injected via JS -->
+                <div class="orbit-center">
+                    <i class="fas fa-code"></i>
+                </div>
+                <div class="skills-grid" id="skills-grid">
+                    <!-- Dynamic Content -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">03</span>
+                <h2 class="section-title">أعمال مختارة</h2>
+            </div>
+
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="web">مواقع ويب</button>
+                <button class="filter-btn" data-filter="app">تطبيقات</button>
+                <button class="filter-btn" data-filter="design">تصميم</button>
+            </div>
+
+            <div class="projects-grid" id="projects-grid">
+                <!-- Projects will be injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">04</span>
+                <h2 class="section-title">لنبدأ العمل</h2>
+            </div>
+            <div class="contact-wrapper glass-card">
+                <div class="contact-info">
+                    <h3>دعنا نحول فكرتك إلى واقع</h3>
+                    <p>هل لديك مشروع في بالك؟ لا تتردد في التواصل معي.</p>
+                    <ul class="contact-list">
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>albdalh321@gmail.com</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+968 7759 9875</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>سلطنة عمان</span>
+                        </li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#" class="social-btn"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name">الاسم</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email">البريد الإلكتروني</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" required placeholder=" "></textarea>
+                        <label for="message">الرسالة</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary">إرسال الرسالة <i
+                            class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <footer>
+            <p>© 2025 Abdullah. جميع الحقوق محفوظة.</p>
+        </footer>
+    </section>
+
+    <!-- Noise Overlay -->
+    <div class="noise"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
